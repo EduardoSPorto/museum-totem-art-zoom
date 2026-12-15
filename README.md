@@ -1,4 +1,7 @@
-# Museum Totem Art Zoom
+# Além da Pintura
+Descobrindo a química e a ciência por trás da pintura.
+<img width="1200" height="400" alt="GitImage_2" src="https://github.com/user-attachments/assets/ba855c34-6c66-4683-b912-fa291706e119" />
+
 **Exploração de pigmentos por meio de arte, química e interação por gestos**
 
 O Museum Totem Art Zoom é uma aplicação interativa para instalações educativas e museológicas. O visitante explora regiões de uma pintura com gestos de mão, consulta informações sobre os materiais e visualiza estruturas moleculares e cristalinas em 3D.
@@ -125,3 +128,8 @@ Se necessário, inicie manualmente um servidor, por exemplo com `python3 -m http
 - **Atalhos:** `Shift + L` alterna o idioma; `Shift + M` ativa ou desativa a narração TTS opcional; `D` mostra ou oculta o painel de depuração. Um atendente também pode apresentar as informações verbalmente.
 
 ---
+
+## Para mais informações
+https://drive.google.com/file/d/1JasEJ02qRZ8RJk2L5a650O_HoberQizA/view?usp=sharing
+---
+
