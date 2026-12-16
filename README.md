@@ -10,6 +10,14 @@ O projeto conecta a apreciação artística ao estudo dos materiais que compõem
 
 ---
 
+## Como citar
+
+PORTO, Eduardo Sampaio. *Desenvolvimento de um Sistema Interativo para Totem Integrando Química e Artes Visuais por Meio da Visão Computacional*. 2026. 54 f. Trabalho de Conclusão de Curso (Bacharelado em Ciência da Computação) – Centro de Desenvolvimento Tecnológico, Universidade Federal de Pelotas, Pelotas, 2026.
+
+O trabalho completo está disponível no repositório: [PDF](extra/desenvolvimento_de_um_sistema_interativo_para_totem_Integrando_quimica_e_artes_visuais_por_meio_da_visao_computacional.pdf). O registro BibTeX está em [extra/Porto2026.bib](extra/Porto2026.bib).
+
+---
+
 ## Experiência
 
 1. **Obra:** Explore a pintura em tela cheia. A pinça seleciona regiões interativas e destaca a área correspondente.
@@ -86,6 +94,7 @@ museum-totem-art-zoom/
 │   ├── views/
 │   │   └── materialView.js    # Controle da visão de detalhes do material (Nível 2)
 │   └── state.js               # Gerenciador de estado global da aplicação
+├── extra/                     # Trabalho acadêmico e referência BibTeX
 ├── config.js                  # Configuração padrão de idioma e narração opcional
 ├── painting-pigment-explorer.html # Arquivo HTML principal (Entrypoint) do sistema
 ├── launcher.html              # Interface para configurar idioma e narração
@@ -127,9 +136,5 @@ Se necessário, inicie manualmente um servidor, por exemplo com `python3 -m http
 - **Explorar uma estrutura:** No nível 3, faça uma pinça sobre o modelo e mova a mão para girá-lo.
 - **Atalhos:** `Shift + L` alterna o idioma; `Shift + M` ativa ou desativa a narração TTS opcional; `D` mostra ou oculta o painel de depuração. Um atendente também pode apresentar as informações verbalmente.
 
----
-
-## Para mais informações
-https://drive.google.com/file/d/1JasEJ02qRZ8RJk2L5a650O_HoberQizA/view?usp=sharing
 ---
 
