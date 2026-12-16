@@ -14,7 +14,7 @@ O projeto conecta a apreciação artística ao estudo dos materiais que compõem
 
 PORTO, Eduardo Sampaio. *Desenvolvimento de um Sistema Interativo para Totem Integrando Química e Artes Visuais por Meio da Visão Computacional*. 2026. 54 f. Trabalho de Conclusão de Curso (Bacharelado em Ciência da Computação) – Centro de Desenvolvimento Tecnológico, Universidade Federal de Pelotas, Pelotas, 2026.
 
-O trabalho completo está disponível no repositório: [PDF](extra/desenvolvimento_de_um_sistema_interativo_para_totem_Integrando_quimica_e_artes_visuais_por_meio_da_visao_computacional.pdf). O registro BibTeX está em [extra/Porto2026.bib](extra/Porto2026.bib).
+O trabalho está disponível como [PDF no GitHub](extra/desenvolvimento_de_um_sistema_interativo_para_totem_Integrando_quimica_e_artes_visuais_por_meio_da_visao_computacional.pdf) ou na [fonte externa (Google Drive)](https://drive.google.com/file/d/1JasEJ02qRZ8RJk2L5a650O_HoberQizA/view?usp=sharing). O registro BibTeX está em [extra/Porto2026.bib](extra/Porto2026.bib).
 
 ---
 
